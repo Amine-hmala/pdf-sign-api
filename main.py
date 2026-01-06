@@ -23,8 +23,7 @@ async def sign_pdf(
     doc = fitz.open(pdf_path)
     page = doc[-1]
 
-    img_doc = fitz.open(sig_path)
-    img = fitz.Pixmap(fitz.csRGB, img_doc)
+    img = fitz.Pixmap(sig_path)
 
     largeur = 200
     ratio = largeur / img.width
