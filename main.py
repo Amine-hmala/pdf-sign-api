@@ -36,7 +36,7 @@ async def sign_pdf(
     img = sig_page.get_pixmap()  # conversion en image
 
     # Paramètres de placement (bas-droite)
-    largeur = 200
+    largeur = 300
     ratio = largeur / img.width
     hauteur = img.height * ratio
 
